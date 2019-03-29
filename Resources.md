@@ -11,3 +11,4 @@
 # Other
 - [NYU Tutorial Videos](https://www.nyu.edu/students/student-information-and-resources/registration-records-and-graduation/albert-help/training/students/registration/add.html "External link to NYU videos")
 - [W3 Page Structure Tutorials](https://www.w3.org/WAI/tutorials/page-structure/ "external link to w3c") - Explanations on proper page structure using semantic html, aria-labeling, headings & more
+- [NYU Recommended Wordpress Themes](https://nyu.service-now.com/servicelink/kb_search.do?id=KB0016631 "external link to nyu website")
