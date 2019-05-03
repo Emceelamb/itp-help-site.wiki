@@ -8,6 +8,9 @@
 - [NYU Accessible Component Guide](https://docs.google.com/document/d/1r5JnldOnd9gEn4FVEtGzThSZRVkh5oTljzpWvE-tNk8/edit?usp=sharing "link to google doc for NYU affils")
 - [Universal Design Online Content Inspection Tool (UDOIT)](https://cdl.ucf.edu/teach/accessibility/udoit/ "external link to University of Central Florida website")
 
+# Guidelines document
+- [Google docs word](https://docs.google.com/document/d/17YZU6_mjFaFHBjktWMbu_58ghq4vnYTLOTV5tkjFdMY/edit)
+
 # Other
 - [NYU Tutorial Videos](https://www.nyu.edu/students/student-information-and-resources/registration-records-and-graduation/albert-help/training/students/registration/add.html "External link to NYU videos")
 - [W3 Page Structure Tutorials](https://www.w3.org/WAI/tutorials/page-structure/ "external link to w3c") - Explanations on proper page structure using semantic html, aria-labeling, headings & more
